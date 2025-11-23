@@ -14,3 +14,5 @@ git add .
 
 git config ---global users.name "nil"
 git config ---global users.email "maliniranjan8963@gmail.com"
+
+git remote add origin https://github.com/Niranjanmali987/Nodejs.git
